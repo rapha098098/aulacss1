@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background: black;
+}
+h1,p,h2 {
+    color: aliceblue;
+}
+.minha-bola{
+    width: 100px;
+    height: 100px;
+    background-color: #ff4757;
+    border-radius: 50%;
+}
+.minha-bola img{
+    width: 100px;
+    height: 100px;
+    background-color: #ff4757;
+    border-radius: 50%;
+    border: solid 3px gray;
+}
+h1, h2{
+    text-align: center;
+}
+
+
+
